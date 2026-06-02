@@ -1,0 +1,114 @@
+<h2>添加卡片的两种方式</h2>
+<p class="subtitle">单张手动输入 + 批量导入</p>
+
+<div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center;">
+
+  <!-- Single card editor -->
+  <div class="mockup" style="max-width:400px;flex:1;min-width:340px;">
+    <div class="mockup-header">方式一：单张添加</div>
+    <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:460px;">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+        <span style="font-size:18px;">←</span>
+        <span style="font-weight:bold;">添加卡片</span>
+      </div>
+      <select style="width:100%;padding:10px;background:#0f3460;color:#eee;border:1px solid #333;border-radius:8px;margin-bottom:16px;font-size:14px;">
+        <option>🍔 日常饮食</option>
+        <option>🚇 出行交通</option>
+        <option>🏠 租房住房</option>
+        <option>🏦 银行办事</option>
+      </select>
+      <label style="color:#888;font-size:12px;">英文单词</label>
+      <input class="mock-input" placeholder="e.g. avocado" style="width:100%;margin-bottom:12px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+      <label style="color:#888;font-size:12px;">中文释义</label>
+      <input class="mock-input" placeholder="e.g. 牛油果" style="width:100%;margin-bottom:12px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+      <label style="color:#888;font-size:12px;">例句（可选）</label>
+      <input class="mock-input" placeholder="e.g. I'd like an avocado salad." style="width:100%;margin-bottom:8px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+      <div style="color:#888;font-size:11px;margin-bottom:16px;">例句能帮助记忆单词的实际用法</div>
+      <button style="width:100%;background:#e94560;color:#fff;border:none;padding:12px;border-radius:8px;font-size:15px;font-weight:bold;">保存卡片</button>
+    </div>
+  </div>
+
+  <!-- Batch import -->
+  <div class="mockup" style="max-width:400px;flex:1;min-width:340px;">
+    <div class="mockup-header">方式二：批量导入</div>
+    <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:460px;">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+        <span style="font-size:18px;">←</span>
+        <span style="font-weight:bold;">批量导入</span>
+      </div>
+      <select style="width:100%;padding:10px;background:#0f3460;color:#eee;border:1px solid #333;border-radius:8px;margin-bottom:16px;font-size:14px;">
+        <option>🍔 日常饮食</option>
+      </select>
+      <div style="background:#16213e;border:1px dashed #444;border-radius:10px;padding:20px;text-align:center;margin-bottom:12px;min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+        <div style="font-size:36px;margin-bottom:8px;">📋</div>
+        <div style="color:#888;font-size:14px;">粘贴表格数据</div>
+        <div style="color:#666;font-size:12px;margin-top:4px;line-height:1.6;">每行一张卡片，用 Tab/逗号 分隔<br>第1列: 英文 | 第2列: 中文 | 第3列: 例句</div>
+      </div>
+      <textarea placeholder="avocado    牛油果    I'd like an avocado salad.
+landlord    房东    My landlord raised the rent.
+deposit    押金    We paid a deposit.
+lease    租约    The lease is for one year." style="width:100%;height:100px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;font-family:monospace;font-size:13px;resize:none;"></textarea>
+      <div style="color:#4ecca3;font-size:12px;margin:8px 0;">✓ 识别到 4 张卡片</div>
+      <button style="width:100%;background:#e94560;color:#fff;border:none;padding:12px;border-radius:8px;font-size:15px;font-weight:bold;">导入 4 张卡片</button>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>卡片数据结构</h3>
+  <table style="width:100%;border-collapse:collapse;font-size:14px;">
+    <tr style="border-bottom:1px solid #333;">
+      <th style="text-align:left;padding:8px;color:#888;">字段</th>
+      <th style="text-align:left;padding:8px;color:#888;">说明</th>
+      <th style="text-align:left;padding:8px;color:#888;">必填</th>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">word</td>
+      <td style="padding:8px;">英文单词/短语</td>
+      <td style="padding:8px;color:#4ecca3;">✓</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">meaning</td>
+      <td style="padding:8px;">中文释义</td>
+      <td style="padding:8px;color:#4ecca3;">✓</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">example</td>
+      <td style="padding:8px;">英文例句</td>
+      <td style="padding:8px;color:#888;">可选</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">deckId</td>
+      <td style="padding:8px;">所属牌组</td>
+      <td style="padding:8px;color:#4ecca3;">✓</td>
+    </tr>
+  </table>
+</div>
+
+<div class="section">
+  <h3>卡片编辑方式怎么样？</h3>
+
+  <div class="options">
+    <div class="option" data-choice="good" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>两种方式都合适，继续</h3>
+        <p>单张输入 + 批量粘贴覆盖了日常场景</p>
+      </div>
+    </div>
+    <div class="option" data-choice="add-fields" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>需要更多字段</h3>
+        <p>比如发音、图片、词性等</p>
+      </div>
+    </div>
+    <div class="option" data-choice="simpler-card" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>太复杂了，只保留单词+释义</h3>
+        <p>例句以后再说</p>
+      </div>
+    </div>
+  </div>
+</div>

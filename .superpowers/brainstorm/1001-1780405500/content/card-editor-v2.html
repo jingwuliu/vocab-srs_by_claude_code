@@ -1,0 +1,119 @@
+<h2>卡片编辑 — 更新：更丰富的字段</h2>
+<p class="subtitle">加入发音、词性、图片，更适合深入学习</p>
+
+<div class="mockup" style="max-width:420px;margin:0 auto;">
+  <div class="mockup-header">📱 添加/编辑卡片</div>
+  <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:620px;">
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+      <span style="font-size:18px;">←</span>
+      <span style="font-weight:bold;">编辑卡片</span>
+    </div>
+
+    <select style="width:100%;padding:10px;background:#0f3460;color:#eee;border:1px solid #333;border-radius:8px;margin-bottom:16px;font-size:14px;">
+      <option>🍔 日常饮食</option>
+      <option>🚇 出行交通</option>
+    </select>
+
+    <label style="color:#888;font-size:12px;">英文单词 *</label>
+    <input class="mock-input" value="avocado" placeholder="英文单词" style="width:100%;margin-bottom:10px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+
+    <label style="color:#888;font-size:12px;">音标 / 发音</label>
+    <input class="mock-input" value="/ˌævəˈkɑːdoʊ/" placeholder="e.g. /ˈæp.l/" style="width:100%;margin-bottom:10px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+
+    <div style="display:flex;gap:8px;margin-bottom:10px;">
+      <div style="flex:1;">
+        <label style="color:#888;font-size:12px;">词性</label>
+        <select style="width:100%;padding:10px;background:#16213e;color:#eee;border:1px solid #333;border-radius:8px;">
+          <option>名词 (n.)</option>
+          <option>动词 (v.)</option>
+          <option>形容词 (adj.)</option>
+          <option>副词 (adv.)</option>
+          <option>短语 (phrase)</option>
+        </select>
+      </div>
+      <div style="flex:1;">
+        <label style="color:#888;font-size:12px;">难度</label>
+        <select style="width:100%;padding:10px;background:#16213e;color:#eee;border:1px solid #333;border-radius:8px;">
+          <option>⭐ 基础</option>
+          <option>⭐⭐ 常用</option>
+          <option>⭐⭐⭐ 进阶</option>
+        </select>
+      </div>
+    </div>
+
+    <label style="color:#888;font-size:12px;">中文释义 *</label>
+    <input class="mock-input" value="牛油果" placeholder="中文释义" style="width:100%;margin-bottom:10px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+
+    <label style="color:#888;font-size:12px;">图片（可选，帮助记忆）</label>
+    <div style="background:#16213e;border:1px dashed #444;border-radius:10px;padding:16px;text-align:center;margin-bottom:10px;">
+      <div style="font-size:28px;margin-bottom:4px;">🖼️</div>
+      <div style="color:#666;font-size:12px;">点击上传图片</div>
+      <div style="color:#555;font-size:11px;">或粘贴图片链接</div>
+    </div>
+
+    <label style="color:#888;font-size:12px;">例句</label>
+    <input class="mock-input" value="I'd like an avocado salad." placeholder="英文例句" style="width:100%;margin-bottom:6px;background:#16213e;border:1px solid #333;color:#eee;padding:10px;border-radius:8px;">
+    <input class="mock-input" value="我想要一份牛油果沙拉。" placeholder="例句翻译（可选）" style="width:100%;margin-bottom:14px;background:#16213e;border:1px solid #333;color:#999;padding:10px;border-radius:8px;">
+
+    <div style="display:flex;gap:8px;">
+      <button style="flex:1;background:transparent;color:#888;border:1px solid #444;padding:12px;border-radius:8px;font-size:14px;">删除</button>
+      <button style="flex:2;background:#e94560;color:#fff;border:none;padding:12px;border-radius:8px;font-size:15px;font-weight:bold;">保存卡片</button>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>新增字段</h3>
+  <table style="width:100%;border-collapse:collapse;font-size:14px;">
+    <tr style="border-bottom:1px solid #333;">
+      <th style="text-align:left;padding:8px;color:#888;">字段</th>
+      <th style="text-align:left;padding:8px;color:#888;">类型</th>
+      <th style="text-align:left;padding:8px;color:#888;">说明</th>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">word</td><td style="padding:8px;">string</td><td style="padding:8px;">英文单词/短语（必填）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">phonetic</td><td style="padding:8px;">string</td><td style="padding:8px;">音标，如 /ˈæp.l/（可选）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">partOfSpeech</td><td style="padding:8px;">enum</td><td style="padding:8px;">名词/动词/形容词/副词/短语（可选）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">difficulty</td><td style="padding:8px;">enum</td><td style="padding:8px;">基础/常用/进阶（可选）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">meaning</td><td style="padding:8px;">string</td><td style="padding:8px;">中文释义（必填）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">image</td><td style="padding:8px;">string</td><td style="padding:8px;">图片 URL / base64（可选）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">example</td><td style="padding:8px;">string</td><td style="padding:8px;">英文例句（可选）</td>
+    </tr>
+    <tr style="border-bottom:1px solid #222;">
+      <td style="padding:8px;color:#e94560;">exampleTranslation</td><td style="padding:8px;">string</td><td style="padding:8px;">例句中文翻译（可选）</td>
+    </tr>
+  </table>
+</div>
+
+<div class="section">
+  <h3>字段够了吗？</h3>
+
+  <div class="options">
+    <div class="option" data-choice="good" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>字段够用，继续</h3>
+        <p>音标+词性+例句+图片，足够深度学习</p>
+      </div>
+    </div>
+    <div class="option" data-choice="too-much" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>太多了，简化一些</h3>
+        <p>只保留音标和词性，去掉图片和难度</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,145 @@
+<h2>统计页面</h2>
+<p class="subtitle">查看学习进度和复习趋势</p>
+
+<div class="mockup" style="max-width:420px;margin:0 auto;">
+  <div class="mockup-header">📱 学习统计</div>
+  <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:620px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+      <span style="font-weight:bold;font-size:18px;">📊 学习统计</span>
+      <select style="background:#0f3460;color:#eee;border:1px solid #333;padding:6px 10px;border-radius:6px;font-size:12px;">
+        <option>本周</option>
+        <option>本月</option>
+        <option>全部</option>
+      </select>
+    </div>
+
+    <!-- Overview cards -->
+    <div style="display:flex;gap:10px;margin-bottom:16px;">
+      <div style="flex:1;background:#16213e;border-radius:12px;padding:14px;text-align:center;">
+        <div style="font-size:24px;font-weight:bold;color:#e94560;">125</div>
+        <div style="font-size:11px;color:#888;">总卡片</div>
+      </div>
+      <div style="flex:1;background:#16213e;border-radius:12px;padding:14px;text-align:center;">
+        <div style="font-size:24px;font-weight:bold;color:#4ecca3;">38</div>
+        <div style="font-size:11px;color:#888;">已掌握</div>
+      </div>
+      <div style="flex:1;background:#16213e;border-radius:12px;padding:14px;text-align:center;">
+        <div style="font-size:24px;font-weight:bold;color:#3498db;">7</div>
+        <div style="font-size:11px;color:#888;">连续天数</div>
+      </div>
+    </div>
+
+    <!-- Weekly bar chart mockup -->
+    <div style="background:#16213e;border-radius:12px;padding:16px;margin-bottom:16px;">
+      <div style="font-weight:bold;font-size:14px;margin-bottom:12px;">📈 每日复习量</div>
+      <div style="display:flex;align-items:flex-end;gap:8px;height:100px;padding-bottom:4px;">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#e94560;height:40px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">一</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#e94560;height:65px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">二</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#e94560;height:50px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">三</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#e94560;height:80px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">四</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#e94560;height:55px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">五</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#4ecca3;height:70px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">六</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:100%;background:#e94560;height:35px;border-radius:3px 3px 0 0;"></div>
+          <div style="font-size:10px;color:#888;margin-top:4px;">日</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:10px;font-size:11px;color:#666;">
+        <span>🔴 复习</span><span>🟢 新学</span><span style="margin-left:auto;">日均 56 张</span>
+      </div>
+    </div>
+
+    <!-- Per-deck progress -->
+    <div style="background:#16213e;border-radius:12px;padding:16px;margin-bottom:16px;">
+      <div style="font-weight:bold;font-size:14px;margin-bottom:12px;">📚 各牌组进度</div>
+      <div style="margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>🍔 日常饮食</span><span style="color:#4ecca3;">82%</span>
+        </div>
+        <div style="background:#333;border-radius:4px;height:6px;">
+          <div style="background:#4ecca3;width:82%;height:6px;border-radius:4px;"></div>
+        </div>
+      </div>
+      <div style="margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>🚇 出行交通</span><span style="color:#e67e22;">60%</span>
+        </div>
+        <div style="background:#333;border-radius:4px;height:6px;">
+          <div style="background:#e67e22;width:60%;height:6px;border-radius:4px;"></div>
+        </div>
+      </div>
+      <div style="margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>🏠 租房住房</span><span style="color:#e67e22;">45%</span>
+        </div>
+        <div style="background:#333;border-radius:4px;height:6px;">
+          <div style="background:#e67e22;width:45%;height:6px;border-radius:4px;"></div>
+        </div>
+      </div>
+      <div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>🏦 银行办事</span><span style="color:#e94560;">25%</span>
+        </div>
+        <div style="background:#333;border-radius:4px;height:6px;">
+          <div style="background:#e94560;width:25%;height:6px;border-radius:4px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>统计页设计</h3>
+  <ul>
+    <li><strong>概览区</strong> — 总卡片数、已掌握数、连续学习天数</li>
+    <li><strong>每日复习量</strong> — 柱状图展示本周每天的复习量（复习 vs 新学）</li>
+    <li><strong>牌组进度</strong> — 进度条展示每个牌组的掌握情况</li>
+    <li><strong>时间筛选</strong> — 本周/本月/全部切换</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>统计页怎么样？</h3>
+
+  <div class="options">
+    <div class="option" data-choice="good" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>统计够用，继续</h3>
+        <p>进度 + 趋势都有了</p>
+      </div>
+    </div>
+    <div class="option" data-choice="more-stats" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>还想看更多统计</h3>
+        <p>比如复习准确率、遗忘曲线等</p>
+      </div>
+    </div>
+    <div class="option" data-choice="no-stats" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>不需要统计页</h3>
+        <p>简单就好，去掉统计</p>
+      </div>
+    </div>
+  </div>
+</div>

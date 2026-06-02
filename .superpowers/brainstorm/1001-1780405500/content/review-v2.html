@@ -1,0 +1,99 @@
+<h2>SRS 复习 — 双向模式</h2>
+<p class="subtitle">两种卡片方向交替出现，贴近真实使用场景</p>
+
+<div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center;">
+
+  <!-- Mode 1: 看英文想中文 -->
+  <div class="mockup" style="max-width:380px;flex:1;min-width:320px;">
+    <div class="mockup-header">模式 A：看英文 → 想中文（阅读理解）</div>
+    <div class="mockup-body" style="padding:24px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+      <span style="background:#0f3460;color:#3498db;padding:2px 10px;border-radius:8px;font-size:11px;margin-bottom:16px;">📖 英 → 中</span>
+      <div style="background:#16213e;border-radius:16px;padding:36px 32px;max-width:300px;cursor:pointer;">
+        <div style="font-size:34px;font-weight:bold;margin-bottom:8px;">landlord</div>
+        <div style="color:#888;font-size:14px;">点击卡片翻转</div>
+      </div>
+      <div style="color:#888;font-size:13px;margin-top:20px;">🏠 租房住房 · 3/25</div>
+    </div>
+  </div>
+
+  <!-- Mode 2: 看中文想英文 -->
+  <div class="mockup" style="max-width:380px;flex:1;min-width:320px;">
+    <div class="mockup-header">模式 B：看中文 → 说英文（口语表达）</div>
+    <div class="mockup-body" style="padding:24px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+      <span style="background:#2d132c;color:#e94560;padding:2px 10px;border-radius:8px;font-size:11px;margin-bottom:16px;">🗣️ 中 → 英</span>
+      <div style="background:#16213e;border-radius:16px;padding:36px 32px;max-width:300px;cursor:pointer;">
+        <div style="font-size:20px;color:#888;margin-bottom:8px;">中文释义</div>
+        <div style="font-size:34px;font-weight:bold;">房东</div>
+        <div style="color:#888;font-size:14px;margin-top:4px;">说出对应的英文单词</div>
+      </div>
+      <div style="color:#888;font-size:13px;margin-top:20px;">🏠 租房住房 · 4/25</div>
+    </div>
+  </div>
+</div>
+
+<!-- After flip for Mode 2 -->
+<div class="section">
+  <h3>翻转后 — 两种模式都显示完整信息</h3>
+  <div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center;">
+    <div class="mockup" style="max-width:380px;flex:1;min-width:280px;">
+      <div class="mockup-header">模式 A 翻转后</div>
+      <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+        <div style="background:#16213e;border-radius:16px;padding:28px 24px;max-width:300px;">
+          <div style="font-size:28px;font-weight:bold;margin-bottom:6px;">landlord</div>
+          <div style="font-size:22px;color:#4ecca3;margin-bottom:12px;">房东</div>
+          <div style="color:#888;font-size:14px;border-top:1px solid #333;padding-top:12px;">My landlord raised the rent.</div>
+          <div style="color:#aaa;font-size:13px;">房东涨了房租。</div>
+        </div>
+      </div>
+    </div>
+    <div class="mockup" style="max-width:380px;flex:1;min-width:280px;">
+      <div class="mockup-header">模式 B 翻转后</div>
+      <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+        <div style="background:#16213e;border-radius:16px;padding:28px 24px;max-width:300px;">
+          <div style="font-size:22px;color:#888;margin-bottom:6px;">房东</div>
+          <div style="font-size:28px;font-weight:bold;color:#4ecca3;margin-bottom:12px;">landlord</div>
+          <div style="color:#888;font-size:14px;border-top:1px solid #333;padding-top:12px;">My landlord raised the rent.</div>
+          <div style="color:#aaa;font-size:13px;">房东涨了房租。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>核心改进</h3>
+  <ul>
+    <li><strong>每张卡片有两个复习方向</strong> — 同一个词，有时候考你"看到英文认不认识"，有时候考你"想表达时能不能说出来"</li>
+    <li><strong>SRS 独立追踪</strong> — 英→中和中→英作为独立的复习记录，因为"认得"和"能用"是两种能力</li>
+    <li><strong>顶部标签区分</strong> — 📖 英→中 / 🗣️ 中→英，一眼知道当前方向</li>
+    <li><strong>翻转后信息一致</strong> — 无论哪个方向，翻过去都看到完整信息：单词 + 释义 + 例句</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>这个双向设计怎么样？</h3>
+
+  <div class="options">
+    <div class="option" data-choice="good-both" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>双向模式很好，继续</h3>
+        <p>英→中和中→英都覆盖，贴近实际使用</p>
+      </div>
+    </div>
+    <div class="option" data-choice="en-first" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>只要英→中</h3>
+        <p>先练好看得懂再说</p>
+      </div>
+    </div>
+    <div class="option" data-choice="other-direction" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>有其他想法</h3>
+        <p>在终端里告诉我</p>
+      </div>
+    </div>
+  </div>
+</div>

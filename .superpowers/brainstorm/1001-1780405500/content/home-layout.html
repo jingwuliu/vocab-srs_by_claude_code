@@ -1,0 +1,91 @@
+<h2>首页 — 牌组列表</h2>
+<p class="subtitle">展示所有牌组，点击开始复习或管理卡片</p>
+
+<div class="mockup" style="max-width:420px;margin:0 auto;">
+  <div class="mockup-header">📱 牌组首页</div>
+  <div class="mockup-body" style="padding:16px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:600px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+      <span style="font-size:20px;font-weight:bold;">📚 我的牌组</span>
+      <span style="background:#0f3460;color:#e94560;padding:4px 12px;border-radius:12px;font-size:13px;">待复习 12</span>
+    </div>
+    <!-- Deck cards -->
+    <div style="background:#16213e;border-radius:12px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div style="font-weight:bold;font-size:15px;">🇬🇧 英语日常词汇</div>
+        <div style="font-size:12px;color:#888;margin-top:2px;">120 张卡片 · 待复习 5</div>
+      </div>
+      <div style="color:#e94560;font-size:20px;">▶</div>
+    </div>
+    <div style="background:#16213e;border-radius:12px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div style="font-weight:bold;font-size:15px;">🇯🇵 日语 N5 词汇</div>
+        <div style="font-size:12px;color:#888;margin-top:2px;">80 张卡片 · 待复习 3</div>
+      </div>
+      <div style="color:#e94560;font-size:20px;">▶</div>
+    </div>
+    <div style="background:#16213e;border-radius:12px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <div style="font-weight:bold;font-size:15px;">🇪🇸 西班牙语基础</div>
+        <div style="font-size:12px;color:#888;margin-top:2px;">45 张卡片 · 待复习 4</div>
+      </div>
+      <div style="color:#e94560;font-size:20px;">▶</div>
+    </div>
+    <div style="background:#16213e;border-radius:12px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;opacity:0.5;">
+      <div>
+        <div style="font-weight:bold;font-size:15px;">📖 常用短语</div>
+        <div style="font-size:12px;color:#888;margin-top:2px;">30 张卡片 · 全部掌握 ✅</div>
+      </div>
+      <div style="color:#888;font-size:20px;">▶</div>
+    </div>
+    <!-- Add button -->
+    <div style="background:#0f3460;border:2px dashed #e94560;border-radius:12px;padding:14px;text-align:center;color:#e94560;font-weight:bold;cursor:pointer;">
+      + 新建牌组
+    </div>
+    <!-- Bottom nav hint -->
+    <div style="display:flex;justify-content:space-around;margin-top:20px;color:#666;font-size:12px;">
+      <span style="color:#e94560;">📚 牌组</span>
+      <span>🔄 复习</span>
+      <span>⚙️ 设置</span>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>页面元素说明</h3>
+  <ul>
+    <li><strong>顶部状态栏</strong> — 显示待复习总数</li>
+    <li><strong>牌组卡片</strong> — 语言图标 + 名称 + 卡片数 + 待复习数 + 点击进入</li>
+    <li><strong>灰色牌组</strong> — 全部掌握的牌组，视觉上弱化</li>
+    <li><strong>新建牌组</strong> — 虚线按钮，突出但不抢眼</li>
+    <li><strong>底部导航</strong> — 三个主要入口切换</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>这个首页布局怎么样？</h3>
+  <p class="subtitle">重点关注信息密度和层级是否合理</p>
+
+  <div class="options">
+    <div class="option" data-choice="good" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>布局合适，继续</h3>
+        <p>信息密度刚好，层级清晰</p>
+      </div>
+    </div>
+    <div class="option" data-choice="simpler" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>太复杂了，简化</h3>
+        <p>减少信息，更简洁些</p>
+      </div>
+    </div>
+    <div class="option" data-choice="tweaks" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>大体可以，但有调整</h3>
+        <p>请在终端里描述你想改的地方</p>
+      </div>
+    </div>
+  </div>
+</div>

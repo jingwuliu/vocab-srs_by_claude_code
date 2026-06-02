@@ -1,0 +1,100 @@
+<h2>SRS 复习流程</h2>
+<p class="subtitle">三步：看问题 → 想答案 → 自评掌握度</p>
+
+<div style="display:flex;gap:24px;flex-wrap:wrap;justify-content:center;">
+
+  <!-- Step 1: Question -->
+  <div class="mockup" style="max-width:380px;flex:1;min-width:320px;">
+    <div class="mockup-header">第 1 步：看问题</div>
+    <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+      <div style="color:#888;font-size:12px;margin-bottom:8px;">🍔 日常饮食 · 5/45</div>
+      <div style="background:#16213e;border-radius:16px;padding:32px 28px;max-width:300px;">
+        <div style="font-size:32px;margin-bottom:8px;">avocado</div>
+        <div style="color:#888;font-size:14px;">点击翻转查看答案</div>
+      </div>
+      <button style="margin-top:24px;background:#e94560;color:#fff;border:none;padding:10px 40px;border-radius:8px;font-size:15px;cursor:pointer;">翻转卡片</button>
+      <div style="color:#666;font-size:11px;margin-top:8px;">进度 ████████░░ 50%</div>
+    </div>
+  </div>
+
+  <!-- Step 2: Answer -->
+  <div class="mockup" style="max-width:380px;flex:1;min-width:320px;">
+    <div class="mockup-header">第 2 步：看答案</div>
+    <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
+      <div style="color:#888;font-size:12px;margin-bottom:8px;">🍔 日常饮食 · 5/45</div>
+      <div style="background:#16213e;border-radius:16px;padding:32px 28px;max-width:300px;">
+        <div style="font-size:32px;margin-bottom:4px;">avocado</div>
+        <div style="font-size:18px;color:#4ecca3;margin-bottom:12px;">🥑 牛油果 / 鳄梨</div>
+        <div style="color:#888;font-size:14px;border-top:1px solid #333;padding-top:12px;">I'd like an avocado salad.</div>
+        <div style="color:#aaa;font-size:13px;">我想要一份牛油果沙拉。</div>
+      </div>
+      <div style="color:#888;font-size:11px;margin-top:12px;">例句：I'd like an avocado salad.</div>
+    </div>
+  </div>
+
+  <!-- Step 3: Rate -->
+  <div class="mockup" style="max-width:380px;flex:1;min-width:320px;">
+    <div class="mockup-header">第 3 步：自评掌握度</div>
+    <div class="mockup-body" style="padding:20px;background:#1a1a2e;color:#eee;font-family:sans-serif;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+      <div style="text-align:center;margin-bottom:20px;color:#888;font-size:14px;">你记得怎么样？</div>
+      <div style="display:flex;flex-direction:column;gap:10px;width:100%;max-width:280px;">
+        <div style="background:#2d132c;border:1px solid #c0392b;border-radius:10px;padding:12px;color:#e74c3c;text-align:center;font-weight:bold;font-size:14px;">🔴 完全忘了</div>
+        <div style="background:#1a1a2e;border:1px solid #e67e22;border-radius:10px;padding:12px;color:#e67e22;text-align:center;font-weight:bold;font-size:14px;">🟠 有点印象</div>
+        <div style="background:#1a2e1a;border:1px solid #27ae60;border-radius:10px;padding:12px;color:#2ecc71;text-align:center;font-weight:bold;font-size:14px;">🟢 想起来了</div>
+        <div style="background:#0f3460;border:1px solid #3498db;border-radius:10px;padding:12px;color:#3498db;text-align:center;font-weight:bold;font-size:14px;">🔵 太简单了</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>复习流程说明</h3>
+  <ul>
+    <li><strong>第 1 步</strong> — 只看英文单词，自己回忆中文意思和用法</li>
+    <li><strong>第 2 步</strong> — 翻转卡片，显示释义 + 例句，帮助理解语境</li>
+    <li><strong>第 3 步</strong> — 诚实自评：SM-2 算法根据你的评分自动计算下次复习时间
+      <ul>
+        <li>🔴 忘了 → 明天再复习</li>
+        <li>🟠 有印象 → 2 天后</li>
+        <li>🟢 想起来了 → 间隔 × 2.5 倍</li>
+        <li>🔵 太简单 → 间隔 × 3 倍，不再频繁出现</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>这个复习流程怎么样？</h3>
+  <p class="subtitle">关注意思是否清晰、操作是否顺手</p>
+
+  <div class="options">
+    <div class="option" data-choice="good" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>流程合理，继续</h3>
+        <p>三步清晰，四档自评够了</p>
+      </div>
+    </div>
+    <div class="option" data-choice="tap-flip" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>不要翻面按钮，直接点卡片翻转</h3>
+        <p>更自然，减少一个按钮</p>
+      </div>
+    </div>
+    <div class="option" data-choice="simpler-rating" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>评分简化为 2-3 档</h3>
+        <p>四档太多，选择困难</p>
+      </div>
+    </div>
+    <div class="option" data-choice="other" onclick="toggleSelect(this)">
+      <div class="letter">D</div>
+      <div class="content">
+        <h3>有其他想法</h3>
+        <p>在终端里告诉我</p>
+      </div>
+    </div>
+  </div>
+</div>
