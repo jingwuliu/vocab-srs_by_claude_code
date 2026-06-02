@@ -41,9 +41,10 @@ export function useStats() {
     let mastered = 0
     for (const cardId of cardReviewMap.keys()) {
       const revs = cardReviewMap.get(cardId)!
-      const hasBothDirections = revs.some(r => r.direction === 'en-zh') && revs.some(r => r.direction === 'zh-en')
-      const allFuture = revs.every(r => r.nextReviewAt > now && r.repetitions >= 3)
-      if (hasBothDirections && allFuture) mastered++
+      const zhEnReview = revs.find(r => r.direction === 'zh-en')
+      if (zhEnReview && zhEnReview.nextReviewAt > now && zhEnReview.repetitions >= 3) {
+        mastered++
+      }
     }
     setMasteredCards(mastered)
 
@@ -88,9 +89,8 @@ export function useStats() {
       let deckMastered = 0
       for (const cardId of deckCardIds) {
         const revs = cardReviewMap.get(cardId) || []
-        const hasBoth = revs.some(r => r.direction === 'en-zh') && revs.some(r => r.direction === 'zh-en')
-        const allFuture = revs.every(r => r.nextReviewAt > now && r.repetitions >= 3)
-        if (hasBoth && allFuture) deckMastered++
+        const zhEnReview = revs.find(r => r.direction === 'zh-en')
+        if (zhEnReview && zhEnReview.nextReviewAt > now && zhEnReview.repetitions >= 3) deckMastered++
       }
       progress.push({
         deckId: deck.id,

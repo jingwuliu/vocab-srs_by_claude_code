@@ -21,17 +21,17 @@ export default function ReviewPage() {
   const navigate = useNavigate()
   const { items: dueItems, loading } = useReviews(deckId)
 
-  const [sessionItems, setSessionItems] = useState<Array<{ card: typeof dueItems[0]['card']; direction: 'en-zh' | 'zh-en' }>>([])
+  const [sessionItems, setSessionItems] = useState<Array<{ card: typeof dueItems[0]['card']; direction: 'zh-en' }>>([])
   const [currentIndex, setCurrentIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [started, setStarted] = useState(false)
 
   const startSession = () => {
-    // Generate bidirectional items for each card
-    const items = dueItems.flatMap(item => [
-      { card: item.card, direction: 'en-zh' as const },
-      { card: item.card, direction: 'zh-en' as const },
-    ])
+    // Only ZH→EN direction
+    const items = dueItems.map(item => ({
+      card: item.card,
+      direction: 'zh-en' as const,
+    }))
     setSessionItems(shuffle(items))
     setCurrentIndex(0)
     setFlipped(false)
@@ -82,7 +82,7 @@ export default function ReviewPage() {
           <>
             <p className="text-gray-400 mb-6">
               {dueItems.length > 0
-                ? `有 ${dueItems.length} 张卡片待复习（含双向共 ${dueItems.length * 2} 次）`
+                ? `有 ${dueItems.length} 张卡片待复习`
                 : '🎉 没有待复习的卡片！'}
             </p>
             {dueItems.length > 0 && (
@@ -120,7 +120,6 @@ export default function ReviewPage() {
 
       <FlashCard
         card={current.card}
-        direction={current.direction}
         flipped={flipped}
         onFlip={() => setFlipped(true)}
       />

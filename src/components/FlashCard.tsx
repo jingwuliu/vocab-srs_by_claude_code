@@ -1,33 +1,25 @@
-import type { Card, ReviewDirection } from '../db/database'
+import type { Card } from '../db/database'
 
 interface Props {
   card: Card
-  direction: ReviewDirection
   flipped: boolean
   onFlip: () => void
 }
 
-export default function FlashCard({ card, direction, flipped, onFlip }: Props) {
-  const isEnToZh = direction === 'en-zh'
-
+export default function FlashCard({ card, flipped, onFlip }: Props) {
   return (
     <div
       onClick={onFlip}
       className="bg-[#16213e] rounded-2xl p-8 max-w-sm w-full mx-auto cursor-pointer min-h-[220px] flex flex-col items-center justify-center text-center transition-all duration-300"
     >
-      {/* Direction badge */}
-      <span className={`text-xs px-3 py-1 rounded-full mb-6 ${
-        isEnToZh ? 'bg-[#0f3460] text-[#3498db]' : 'bg-[#2d132c] text-[#e94560]'
-      }`}>
-        {isEnToZh ? '📖 英 → 中' : '🗣️ 中 → 英'}
+      <span className="text-xs px-3 py-1 rounded-full mb-6 bg-[#2d132c] text-[#e94560]">
+        🗣️ 中 → 英
       </span>
 
       {!flipped ? (
-        /* Front side */
+        /* Front side — show Chinese, ask for English */
         <div>
-          <div className="font-bold text-3xl mb-2">
-            {isEnToZh ? card.word : card.meaning}
-          </div>
+          <div className="font-bold text-3xl mb-2">{card.meaning}</div>
           <div className="text-gray-500 text-sm mt-4">点击卡片翻转</div>
         </div>
       ) : (
